@@ -1,0 +1,29 @@
+
+$body-font: $lato-font;
+$heading-font: $playfair-font;
+
+img{
+    max-width: 100%;
+}
+
+h1, .h1{
+    line-height: 6.8rem;
+    font-weight: 600;
+    font-family: $heading-font;
+}
+h3, .h3{
+    line-height: 4.6rem;
+    font-weight: 400;
+    font-family: $heading-font;
+}
+h2, .h2{
+    line-height: 4.6rem;
+    font-weight: 400;
+}
+
+body{
+    line-height: 2.6rem;
+    font-weight: 300;
+    font-family: $body-font;
+}
+
